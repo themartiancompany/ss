@@ -23,6 +23,12 @@
 
 It deprecates DNS.
 
+Its logo can't be hosted on this repository,
+so it will be hosted on an
+[Ethereum Virtual Machine File System](
+  https://github.com/themartiancompany/evmfs)
+only.
+
 ```bash
 man \
   ss
